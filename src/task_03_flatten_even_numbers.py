@@ -1,4 +1,6 @@
 def flatten_even_numbers(matrix: list[list[int]]) -> list[int]:
+    list1 = [number for small_list in matrix for number in small_list if number % 2 == 0]
+    return list1
     """
     Flatten a matrix and filter even numbers using nested list comprehension.
     

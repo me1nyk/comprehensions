@@ -1,4 +1,6 @@
 def clean_words(words: list[str]) -> list[str]:
+    list1 = [word.strip().lower() for word in words if len(word.strip().lower()) > 0]
+    return list1
     """
     Clean and filter a list of words using list comprehension.
 
