@@ -22,4 +22,6 @@ def build_passed_students_map(records: list[dict]) -> dict[str, int]:
         >>> build_passed_students_map(records)
         {"Alice": 75, "Clara": 90}
     """
-    raise NotImplementedError("Implement this function using dict comprehension")
+    passed_students = {v["name"].strip(): v["score"] for v in records if
+                       v["score"] >= 60}
+    return passed_students
