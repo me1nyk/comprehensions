@@ -17,4 +17,5 @@ def clean_words(words: list[str]) -> list[str]:
         >>> clean_words([" Hello ", "WORLD", "   ", " Python "])
         ["hello", "world", "python"]
     """
-    raise NotImplementedError("Implement this function using list comprehension")
+    cleaned_words = [w.strip().lower() for w in words if w.strip()]
+    return cleaned_words
