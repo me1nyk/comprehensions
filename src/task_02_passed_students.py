@@ -1,4 +1,12 @@
 def build_passed_students_map(records: list[dict]) -> dict[str, int]:
+    return {
+        r["name"].strip(): r["score"]
+        for r in records
+        if r["score"] >= 60
+
+    }
+
+
     """
     Build a dictionary of passing students using dict comprehension.
     
