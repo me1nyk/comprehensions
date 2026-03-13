@@ -1,4 +1,5 @@
 def build_passed_students_map(records: list[dict]) -> dict[str, int]:
+
     """
     Build a dictionary of passing students using dict comprehension.
     
@@ -22,4 +23,6 @@ def build_passed_students_map(records: list[dict]) -> dict[str, int]:
         >>> build_passed_students_map(records)
         {"Alice": 75, "Clara": 90}
     """
-    raise NotImplementedError("Implement this function using dict comprehension")
+    return { record["name"].strip(): record["score"]
+             for record in records
+             if record["score"] >= 60}

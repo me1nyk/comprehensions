@@ -18,4 +18,7 @@ def flatten_even_numbers(matrix: list[list[int]]) -> list[int]:
         >>> flatten_even_numbers([[1, 2, 3], [4, 5], [6]])
         [2, 4, 6]
     """
-    raise NotImplementedError("Implement this function using nested list comprehension")
+    return [result
+            for results in matrix
+            for result in results
+            if not result % 2]
