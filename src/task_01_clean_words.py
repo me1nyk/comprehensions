@@ -1,7 +1,15 @@
 def clean_words(words: list[str]) -> list[str]:
-    """
-    Clean and filter a list of words using list comprehension.
+    return [
+        word.strip().lower()
+        for word in words
+        if word.strip()
+    ]
 
+
+
+'''
+   Clean and filter a list of words using list comprehension.
+pytest test_task_01_clean_words.py
     Rules:
     - Strip whitespace from each word
     - Convert each word to lowercase
@@ -15,6 +23,6 @@ def clean_words(words: list[str]) -> list[str]:
 
     Example:
         >>> clean_words([" Hello ", "WORLD", "   ", " Python "])
-        ["hello", "world", "python"]
-    """
-    raise NotImplementedError("Implement this function using list comprehension")
+        ["hello", "world", "python"] '''
+
+
