@@ -1,20 +1,8 @@
 def clean_words(words: list[str]) -> list[str]:
-    """
-    Clean and filter a list of words using list comprehension.
-
-    Rules:
-    - Strip whitespace from each word
-    - Convert each word to lowercase
-    - Keep only words that are not empty after stripping
-
-    Args:
-        words: A list of strings that may contain leading/trailing spaces
-
-    Returns:
-        A new list with cleaned, lowercase, non-empty words
-
-    Example:
-        >>> clean_words([" Hello ", "WORLD", "   ", " Python "])
-        ["hello", "world", "python"]
-    """
-    raise NotImplementedError("Implement this function using list comprehension")
+    new_list = []
+    for i in words:
+        i = i.strip()
+        if i != '':
+            i = i.lower()
+            new_list.append(i)
+    return new_list
